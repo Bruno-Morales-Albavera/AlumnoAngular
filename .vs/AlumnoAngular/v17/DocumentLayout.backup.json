@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\digis\\OneDrive\\Documents\\Bruno Morales Albavera\\AlumnoAngular\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E7487308-411E-4F45-830C-29660FAAFC1F}|PL\\PL.csproj|c:\\users\\digis\\onedrive\\documents\\bruno morales albavera\\alumnoangular\\pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7487308-411E-4F45-830C-29660FAAFC1F}|PL\\PL.csproj|solutionrelative:pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7487308-411E-4F45-830C-29660FAAFC1F}|PL\\PL.csproj|c:\\users\\digis\\onedrive\\documents\\bruno morales albavera\\alumnoangular\\pl\\controllers\\alumnocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7487308-411E-4F45-830C-29660FAAFC1F}|PL\\PL.csproj|solutionrelative:pl\\controllers\\alumnocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6703EC7-7426-4E56-89BB-405E267F6690}|ML\\ML.csproj|c:\\users\\digis\\onedrive\\documents\\bruno morales albavera\\alumnoangular\\ml\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6703EC7-7426-4E56-89BB-405E267F6690}|ML\\ML.csproj|solutionrelative:ml\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6703EC7-7426-4E56-89BB-405E267F6690}|ML\\ML.csproj|c:\\users\\digis\\onedrive\\documents\\bruno morales albavera\\alumnoangular\\ml\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6703EC7-7426-4E56-89BB-405E267F6690}|ML\\ML.csproj|solutionrelative:ml\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7487308-411E-4F45-830C-29660FAAFC1F}|PL\\PL.csproj|c:\\users\\digis\\onedrive\\documents\\bruno morales albavera\\alumnoangular\\pl\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7487308-411E-4F45-830C-29660FAAFC1F}|PL\\PL.csproj|solutionrelative:pl\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7487308-411E-4F45-830C-29660FAAFC1F}|PL\\PL.csproj|c:\\users\\digis\\onedrive\\documents\\bruno morales albavera\\alumnoangular\\pl\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7487308-411E-4F45-830C-29660FAAFC1F}|PL\\PL.csproj|solutionrelative:pl\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09ED39A2-B30E-4BF8-A6D5-86FCC1B1B28F}|BL\\BL.csproj|c:\\users\\digis\\onedrive\\documents\\bruno morales albavera\\alumnoangular\\bl\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09ED39A2-B30E-4BF8-A6D5-86FCC1B1B28F}|BL\\BL.csproj|solutionrelative:bl\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 578,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:15:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:17:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:18:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:19:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\digis\\OneDrive\\Documents\\Bruno Morales Albavera\\AlumnoAngular\\ML\\Result.cs",
+              "RelativeDocumentMoniker": "ML\\Result.cs",
+              "ToolTip": "C:\\Users\\digis\\OneDrive\\Documents\\Bruno Morales Albavera\\AlumnoAngular\\ML\\Result.cs",
+              "RelativeToolTip": "ML\\Result.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T23:55:57.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Alumno.cs",
+              "DocumentMoniker": "C:\\Users\\digis\\OneDrive\\Documents\\Bruno Morales Albavera\\AlumnoAngular\\ML\\Alumno.cs",
+              "RelativeDocumentMoniker": "ML\\Alumno.cs",
+              "ToolTip": "C:\\Users\\digis\\OneDrive\\Documents\\Bruno Morales Albavera\\AlumnoAngular\\ML\\Alumno.cs",
+              "RelativeToolTip": "ML\\Alumno.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T23:55:46.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\digis\\OneDrive\\Documents\\Bruno Morales Albavera\\AlumnoAngular\\PL\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "PL\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\digis\\OneDrive\\Documents\\Bruno Morales Albavera\\AlumnoAngular\\PL\\Properties\\launchSettings.json",
+              "RelativeToolTip": "PL\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-08T23:23:40.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\digis\\OneDrive\\Documents\\Bruno Morales Albavera\\AlumnoAngular\\PL\\Program.cs",
+              "RelativeDocumentMoniker": "PL\\Program.cs",
+              "ToolTip": "C:\\Users\\digis\\OneDrive\\Documents\\Bruno Morales Albavera\\AlumnoAngular\\PL\\Program.cs",
+              "RelativeToolTip": "PL\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T23:23:01.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\digis\\OneDrive\\Documents\\Bruno Morales Albavera\\AlumnoAngular\\PL\\appsettings.json",
+              "RelativeDocumentMoniker": "PL\\appsettings.json",
+              "ToolTip": "C:\\Users\\digis\\OneDrive\\Documents\\Bruno Morales Albavera\\AlumnoAngular\\PL\\appsettings.json",
+              "RelativeToolTip": "PL\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-08T23:22:54.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AlumnoController.cs",
+              "DocumentMoniker": "C:\\Users\\digis\\OneDrive\\Documents\\Bruno Morales Albavera\\AlumnoAngular\\PL\\Controllers\\AlumnoController.cs",
+              "RelativeDocumentMoniker": "PL\\Controllers\\AlumnoController.cs",
+              "ToolTip": "C:\\Users\\digis\\OneDrive\\Documents\\Bruno Morales Albavera\\AlumnoAngular\\PL\\Controllers\\AlumnoController.cs",
+              "RelativeToolTip": "PL\\Controllers\\AlumnoController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAEUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T21:24:09.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Alumno.cs",
+              "DocumentMoniker": "C:\\Users\\digis\\OneDrive\\Documents\\Bruno Morales Albavera\\AlumnoAngular\\BL\\Alumno.cs",
+              "RelativeDocumentMoniker": "BL\\Alumno.cs",
+              "ToolTip": "C:\\Users\\digis\\OneDrive\\Documents\\Bruno Morales Albavera\\AlumnoAngular\\BL\\Alumno.cs",
+              "RelativeToolTip": "BL\\Alumno.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwIwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T21:19:49.951Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 274,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 266,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 498,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
